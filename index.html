@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>සුභ වෙසක් මංගල්‍යයක් වේවා | Vesak Card</title>
+  <meta name="description" content="A nostalgic Sri Lankan Vesak digital greeting card with premium paper-like opening animation." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="bg-[#060917] text-slate-100 overflow-x-hidden">
+  <div class="relative min-h-screen overflow-hidden">
+    <div class="absolute inset-0 bg-[radial-gradient(circle_at_top,_rgba(249,207,111,0.08),_transparent_30%),radial-gradient(circle_at_80%_20%,_rgba(255,222,152,0.12),_transparent_22%),linear-gradient(180deg,_#010512_0%,_#051229_40%,_#080d20_100%)]"></div>
+    <div class="absolute inset-0 pointer-events-none">
+      <div class="absolute animate-slow-float left-10 top-16 h-24 w-24 rounded-full bg-amber-400/10 blur-2xl"></div>
+      <div class="absolute animate-slow-float delay-2000 right-12 top-28 h-32 w-32 rounded-full bg-cyan-200/8 blur-2xl"></div>
+      <div class="absolute animate-slow-float delay-4000 left-1/2 bottom-10 h-28 w-28 rounded-full bg-amber-200/8 blur-2xl"></div>
+    </div>
+
+    <main class="relative z-10 px-6 py-10 sm:px-10 lg:px-16">
+      <div class="mx-auto flex min-h-[calc(100vh-80px)] max-w-6xl flex-col items-center justify-center gap-10 text-center">
+        <div class="max-w-3xl space-y-4">
+          <p class="text-xs uppercase tracking-[0.35em] text-amber-200/70">Vesak Greeting</p>
+          <h1 class="text-4xl sm:text-5xl font-serif font-semibold tracking-tight text-white">සුභ වෙසක් මංගල්‍යයක් වේවා</h1>
+          <p class="mx-auto max-w-2xl text-sm sm:text-base text-slate-300/90 leading-7">A gentle, premium digital Vesak card inspired by the warm feeling of opening an old Sri Lankan greeting card. Experience a soft night glow, floating lanterns, and the calm of Vesak.</p>
+        </div>
+
+        <div class="relative flex w-full max-w-3xl items-center justify-center">
+          <div class="lanterns absolute inset-0 pointer-events-none">
+            <div class="lantern lantern--small left-[8%] top-[30%]"></div>
+            <div class="lantern lantern--medium left-[24%] top-[10%]"></div>
+            <div class="lantern lantern--large right-[16%] top-[18%]"></div>
+            <div class="lantern lantern--small right-[10%] bottom-[18%]"></div>
+            <div class="lantern lantern--medium left-[45%] bottom-[4%]"></div>
+          </div>
+
+          <div class="card-scene relative w-full max-w-2xl">
+            <div class="card-wrapper mx-auto w-[320px] sm:w-[380px] lg:w-[420px]">
+              <div class="card glass-card" id="vesakCard">
+                <div class="card-inner"></div>
+                <div class="card-cover" id="cardCover" aria-hidden="true">
+                  <img src="assets/images/vesak_img.jpeg" alt="Hand-painted Vesak artwork" class="cover-art" loading="lazy" />
+                  <div class="cover-content">
+                    <span class="cover-mark text-amber-200/90">Vesak 2026</span>
+                    <h2 class="mt-6 text-2xl font-semibold text-amber-100">සුභ වෙසක්</h2>
+                    <p class="mt-4 text-sm leading-6 text-slate-200/80">May this special festival surround you with peace, light and loving kindness.</p>
+                    <div class="cover-accent mt-10 rounded-full border border-amber-200/20 bg-white/5 px-4 py-2 text-xs uppercase tracking-[0.35em] text-amber-100/90">Open to receive the blessing</div>
+                  </div>
+                </div>
+                <div class="card-content" id="cardContent" aria-hidden="true">
+                  <div class="content-frame">
+                    <p class="text-sm uppercase tracking-[0.35em] text-amber-200/80">May the light of Vesak</p>
+                    <h2 class="mt-4 text-3xl sm:text-4xl font-serif font-semibold text-white leading-tight">bring peace, wisdom, and compassion</h2>
+                    <p class="mt-6 text-sm sm:text-base leading-7 text-slate-100/85 max-w-xl mx-auto">May the warm light of Vesak fill your heart with calm, the lotus of wisdom blossom in your life, and your days be touched by gentle joy.</p>
+                    <div class="mt-10 flex items-center justify-center gap-3">
+                      <span class="inline-flex h-3 w-3 rounded-full bg-amber-200 shadow-[0_0_20px_rgba(248,208,98,0.35)]"></span>
+                      <span class="text-sm text-slate-200/75">With Metta — Malaka Madhubhashana ❤️</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-4 sm:flex-row sm:justify-center">
+          <button id="openButton" class="btn-primary inline-flex items-center justify-center rounded-full border border-amber-100/20 bg-gradient-to-r from-amber-400/15 to-amber-300/10 px-6 py-3 text-sm font-semibold text-amber-100 shadow-lg shadow-amber-400/10 transition hover:border-amber-200/40 hover:bg-amber-400/10 focus:outline-none focus:ring-2 focus:ring-amber-200/30">✨ Open Vesak Card</button>
+          <button id="audioButton" class="btn-secondary inline-flex items-center justify-center rounded-full border border-slate-400/20 bg-white/5 px-6 py-3 text-sm font-semibold text-slate-100 transition hover:border-amber-200/30 hover:bg-amber-400/10 focus:outline-none focus:ring-2 focus:ring-amber-200/30">🔊 Play Vesak Music</button>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <audio id="vesakAudio" src="assets/audio/Ithipiso%20bhagawa%20araham%20samma%20sambuddho.mp3" preload="none"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
